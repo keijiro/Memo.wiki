@@ -1,2 +1,2 @@
-[OAK-D-Lite](OAK-D-Lite)
-[Unity Native Plugin](Unity Native Plugin)
+- [OAK-D-Lite](OAK-D-Lite)
+- [Unity Native Plugin](UnityNativePlugin)
