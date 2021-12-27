@@ -3,3 +3,4 @@
 - [MacBook Pro](MacBook-Pro)
 - [360-Degree Panorama](360-degree-panorama)
 - [Depth Cameras](Depth-Cameras)
+- [MIDI](MIDI)
