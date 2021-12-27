@@ -1,8 +1,9 @@
-OAK-D-Lite (OpenCV AI Kit - Lite)
+# OAK-D-Lite (OpenCV AI Kit - Lite)
 
-https://www.kickstarter.com/projects/opencv/opencv-ai-kit-oak-depth-camera-4k-cv-edge-object-detection
+https://docs.luxonis.com/projects/hardware/en/latest/pages/DM9095.html
 
-Kickstarter で購入。割引で $89 也。
+[Kickstarter](https://www.kickstarter.com/projects/opencv/opencv-ai-kit-oak-depth-camera-4k-cv-edge-object-detection
+) で購入。割引で $89 也。
 
 ステレオカメラ＋機械学習推論プロセッサ。 Myriad X をベースにしており OpenVINO モデルを使用できる。分かりやすく言えば「AI 内蔵 USB カメラ」。
 
