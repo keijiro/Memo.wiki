@@ -1,4 +1,4 @@
 - [OAK-D-Lite](OAK-D-Lite)
 - [Unity Native Plugin](Unity-Native-Plugin)
 - [MacBook Pro](MacBook-Pro)
-- [360-degree Panorama](360-degree-panorama)
+- [360-Degree Panorama](360-degree-panorama)
