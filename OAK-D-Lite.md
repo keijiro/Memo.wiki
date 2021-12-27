@@ -14,6 +14,8 @@ Kickstarter で購入。割引で $89 也。
 
 https://github.com/keijiro/DepthAITestbed
 
+プラグインのビルドには `brew install libusb` が必要。
+
 ### 開発
 
 普通は Python, OpenCV などを組み合わせて使う。それらを普段から使っている人であれば容易に使いこなせるはず。
