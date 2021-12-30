@@ -16,6 +16,8 @@ Google Cloud Storage は Nearline や Coldline 等の、アーカイブ専用の
 
 # Borg
 
+https://gist.github.com/keijiro/e85d2cf78be90f72bd87fc8a4fe31330
+
 #### Why do you prefer [Borg] over [git-lfs]/[git-annex]?
 
 - GitHub LFS has a 2GB limit on file size. This never works with large projects
