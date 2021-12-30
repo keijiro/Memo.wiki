@@ -14,6 +14,8 @@ https://stype.tv
 
 多くの VSLAM ライブラリは、複雑な外部パッケージ依存を持っており、なかなか使いにくい。特に OpenCV を排除するのが難しい。現時点で理想的な候補は無し。
 
+例： [BAD SLAM](https://github.com/ETH3D/badslam)
+
 # ARKit (Apple)
 
 かなり使いやすいが、精度は完璧とまではいかない。わりと飛んだりズレたりする。
