@@ -13,3 +13,21 @@ Unity プロジェクトであれば GitHub か Plastic SCM を使う。アセ�
 Google Cloud Storage は Nearline や Coldline 等の、アーカイブ専用の安価なストレージクラスが用意されている。プロジェクト完成から長期間経過したプロジェクトはこれらのアーカイブ用クラスへ移動することにより料金を抑えることができる。
 
 ……という理屈だが、今の所まだ Nearline/Coldline を使用したことはない。通常のクラスでもさほど高額な負担にはなっていないため。いずれ検討する時期が来るかもしれない。
+
+# Plastic SCM
+
+### Taking a snapshot of a Plastic SCM workspace with tar
+
+On WSL:
+
+```
+cat ignore.conf | sed -e s/^/./ | tar -I pigz -c -v --exclude=.plastic -X - -f ../snapshot.tar.gz .
+```
+
+### Making a backup of a Plastic SCM repository using the fast-export format
+
+On PowerShell:
+
+```
+cm fast-export RepositoryName backup.fast-export
+```
