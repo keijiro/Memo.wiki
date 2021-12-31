@@ -28,26 +28,26 @@
 
 使い心地は HHKB クオリティだが、やはりケーブル直付けは不便。
 
-### HHKB BT
+## HHKB BT
 
 Bluetooth 対応の HHKB だが、チャタリングが多く発生し使用を断念。これ以降 Bluetooth キーボードは信用できなくなった。
 
-### ThinkPad トラックポイントキーボード
+## ThinkPad トラックポイントキーボード
 
 トラックポイントが使えるのは嬉しかったが、使用感はラップトップ機のキーボードのそれ。運搬中にキートップが外れて紛失する事故があり、それ以降使っていない。
 
-### KBParadise V60
+## KBParadise V60
 
 HHKB 的なキーボードで廉価なものを求めて購入。何台か導入したが、不良率が多く（使ってるうちに入力の入りにくいキーが出てくる）長続きしなかった。
 
-### Archiss ProgresTouch RETRO TINY
+## Archiss ProgresTouch RETRO TINY
 
 V60 の信頼性を高くしたような製品。良い。
 
-### Magicforce Keyboard
+## Magicforce Keyboard
 
 キースイッチの選択肢が多く、品質も高く、デザインもすっきりとしており、非常に良いキーボード。メーカーの存在が不明なことだけが不安要素。ある時期から新製品が登場しなくなった気がする。もう存在していないのかも……
 
-### Durgod Fusion
+## Durgod Fusion
 
 レトロデザインのキーボードだが、単純に品質がとても高くて良かった。 USB-C 有線、無線ドングル、Bluetooth の３方式対応。
