@@ -14,6 +14,14 @@ ffmpeg -i source.mp4 -filter_complex "[0:v] fps=30,scale=500:-1,split [a][b];[a]
 ffmpeg -i source.mov -pix_fmt yuv420p -an -ss 2 -t 3 out.mp4
 ```
 
+## Test video
+
+libavfilter によるテストビデオの生成
+
+```
+ffmpeg -f lavfi -i testsrc=duration=10:size=1920x1080:rate=30 out.mp4
+```
+
 ## X11
 
 FHD, 30 fps で画面全体をキャプチャー
