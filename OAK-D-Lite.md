@@ -24,6 +24,8 @@ https://github.com/keijiro/DepthAITestbed
 - Windows (mingw32 on WSL2): 失敗。 [thread 問題](https://stackoverflow.com/questions/14191566/c-mutex-in-namespace-std-does-not-name-a-type) のため。
 - Linux: 失敗？ `depthai-core` をビルドする際に `cmake` に `"-DBUILD_SHARED_LIBS=ON"` を渡せば、プラグインのビルドまでは進める。 Editor 上でも１度は動かすことができるが、 play mode から edit mode への復帰時にクラッシュする。ただしログへの出力は何も無し。 Standalone Player は起動時に SIGXCPU で止まる。 Editor がクラッシュする現象も SIGXCPU かも？
 
+今の所、 macOS 上での non-universal か、 Windows 上での VS with cmake でしかビルドできない。
+
 # 開発
 
 普通は Python, OpenCV などを組み合わせて使う。それらを普段から使っている人であれば容易に使いこなせるはず。
