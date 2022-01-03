@@ -17,6 +17,12 @@ https://github.com/keijiro/DepthAITestbed
 
 プラグインのビルドには `brew install libusb` が必要。
 
+## ビルド環境
+
+- macOS Apple silicon: 成功
+- macOS universal: 失敗。 depthai-core が universal に未対応。 example のビルドも失敗する。
+- Windows (mingw32 on WSL2): 失敗。 [thread 問題](https://stackoverflow.com/questions/14191566/c-mutex-in-namespace-std-does-not-name-a-type) のため。
+
 # 開発
 
 普通は Python, OpenCV などを組み合わせて使う。それらを普段から使っている人であれば容易に使いこなせるはず。
