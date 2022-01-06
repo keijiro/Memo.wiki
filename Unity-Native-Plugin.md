@@ -9,7 +9,7 @@
 3. `lipo` を使って合成
 
 ```
-lipo -create -o test.bundle test_arm.dylib test_x86.dylib
+lipo -create -output test.bundle test_arm.dylib test_x86.dylib
 ```
 
 # iOS
