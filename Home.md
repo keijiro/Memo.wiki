@@ -16,3 +16,4 @@
 - [収納整理](収納整理)
 - [Bitwig](Bitwig)
 - [Lifehack](Lifehack)
+- [Rust](RustLanguage)
