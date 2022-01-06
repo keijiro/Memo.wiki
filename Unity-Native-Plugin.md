@@ -2,6 +2,16 @@
 
 `.dylib` のライブラリは拡張子を `.bundle` に置換することでそのまま使用できる。
 
+## Universal binary の作り方
+
+1. `aarch64-apple-darwin` で `.dylib` を生成
+2. `x86_64-apple-darwin` で `.dylib` を生成
+3. `lipo` を使って合成
+
+```
+lipo -create -o test.bundle test_arm.dylib test_x86.dylib
+```
+
 # iOS
 
 `.m` や `.c` などのソースファイルを置くことで対応もできるが、ファイル数が多くなって煩雑。 `.a` の形で取り込むのが良い。
