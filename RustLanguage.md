@@ -1,6 +1,20 @@
+# WSL 上で Windows 向けにクロスコンパイル
+
+まず Rust のインストール。公式アプローチで。
+
 ```
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+```
+
+`x86_64-pc-windows-gnu` ターゲットと mingw のインストールを行う。
+
+```
 rustup target add x86_64-pc-windows-gnu
 sudo apt install gcc-mingw-w64-x86-64
-cargo build --release --target=x86_64-pc-windows-gnu
+```
+
+あとは好きなプロジェクトを `x86_64-pc-windows-gnu` ターゲットでビルドするだけで良い。
+
+```
+cargo build --target=x86_64-pc-windows-gnu
 ```
