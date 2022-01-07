@@ -18,3 +18,9 @@ sudo apt install gcc-mingw-w64-x86-64
 ```
 cargo build --target=x86_64-pc-windows-gnu
 ```
+
+# Unity のネイティブプラグインに使う
+
+https://github.com/keijiro/UnityRustPlugin
+
+注意点としては、 cargo type として `dylib` ではなく `cdylib` を用いること。
