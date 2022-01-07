@@ -23,4 +23,4 @@ cargo build --target=x86_64-pc-windows-gnu
 
 https://github.com/keijiro/UnityRustPlugin
 
-注意点としては、 cargo type として `dylib` ではなく `cdylib` を用いること。
+注意点としては、 crate-type として `dylib` ではなく `cdylib` を用いること。
