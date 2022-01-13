@@ -6,6 +6,8 @@
 
 ポストプロセスが崩れる。 Bloom に継ぎ目が生じる。
 
+Unity Recorder の accumulation motion blur なども使えない。
+
 # 編集
 
 Final Cut Pro で簡単に編集できる。
