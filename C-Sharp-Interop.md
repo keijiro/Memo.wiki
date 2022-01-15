@@ -8,6 +8,10 @@ bool 型が byte あるならば、メソッドに `MarshalAs(UnmanagedType.U1)`
 
 `[DllImport("foo")] [return: MarshalAs(UnmanagedType.U1)] static extern bool bar();`
 
+## `StructLayout`
+
+`struct` における `StructLayout` のデフォルト設定は `Sequential` なので、明示的に設定する必要は無い。
+
 ## 配列のやり取り
 
 関数の引数については下記ページを参照。
