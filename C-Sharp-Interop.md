@@ -1,5 +1,12 @@
 C# の managed code と unmanaged code の連携について。
 
+# Blittable / Non-blittable
+
+- `enum` はデフォルトで `int` であり blittable である。
+  - `enum Foo : ushort` のようにすることもできる。
+- `bool` は blittable ではない。
+  - `MarshalAs` を使ってマーシャリングするか、 `uchar` などの型で置き換える必要がある。
+
 # Marshaling
 
 ## Unmanaged から bool を返す
