@@ -22,3 +22,10 @@ https://docs.microsoft.com/en-us/dotnet/framework/interop/marshaling-different-t
 
 返値に配列を使うことは考えない方が良い。複雑過ぎて、そもそも出来るのかどうかもよく分からない。
 
+# 個人的方針
+
+- Managed - Unmanaged 間のやり取りには基本的に blittable 型を用いる。
+ - 参照や配列を扱うこともできる。 Blittable 型であれば pinning によりコピーを避けることが可能。
+ - 
+- `bool` や `string` を用いる場合に non-blittable 型を用いることもある。
+ - その場合はコピー回数を減らすためにも `In`, `Out` 属性を明示的に与えた方が良い。
