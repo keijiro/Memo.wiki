@@ -1,0 +1,1 @@
+C# の managed code と unmanaged code の連携について。
