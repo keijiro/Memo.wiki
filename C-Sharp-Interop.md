@@ -27,6 +27,8 @@ Unmanaged 構造体がポインタを含むようなケースや、 `bool` の�
 
 # Marshaling
 
+https://docs.microsoft.com/en-us/dotnet/framework/interop/interop-marshaling
+
 ## 返値のマーシャリング
 
 `[return: MarshalAs(..)]` のようにする。
