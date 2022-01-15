@@ -4,6 +4,6 @@ C# の managed code と unmanaged code の連携について。
 
 ## Unmanaged から bool を返す
 
-bool 型が byte あるならば：
+bool 型が byte あるならば、メソッドに `MarshalAs(UnmanagedType.U1)` を付けて受け取る。
 
-`[return: MarshalAs(UnmanagedType.U1)]`
+`[DllImport("foo")] [return: MarshalAs(UnmanagedType.U1)] static extern bool bar();`
