@@ -10,7 +10,7 @@ bool 型が byte あるならば、メソッドに `MarshalAs(UnmanagedType.U1)`
 
 ## `StructLayout`
 
-`struct` における `StructLayout` のデフォルト設定は `Sequential` なので、明示的に設定する必要は無い。
+`struct` における `StructLayout` のデフォルト設定は `Sequential` なので、これを明示的に付与する必要は無い。
 
 ## 配列のやり取り
 
