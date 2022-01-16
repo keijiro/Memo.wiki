@@ -1,28 +1,30 @@
+# C# Interoperability
+
 C# の managed code と unmanaged code の連携について。
 
-# 方針
+## 方針
 
-## Blittable 型のみで済むケース
+### Blittable 型のみで済むケース
 
 Interoperability におけるデータのやり取りを blittable 型のみで完結させるというのは、一つの理想系。マーシャリングを行わずに interoperability を実現することができる。
 
 関数の引数には参照や配列を使っても構わない。 Unmanaged 側ではポインタとして受け取ることができる。これらは pinning によって unmanaged 側に引き渡されるため、余計なコピーは発生しない（はず）。
 
-## マーシャリングを用いるケース
+### マーシャリングを用いるケース
 
 Unmanaged 構造体がポインタを含むようなケースや、 `bool` のような非 blittable 型が多用されるケース、文字列のやり取りが発生するケースなどでは、マーシャリングを用いた方がコードが簡潔にまとめられる可能性がある。そのような場合はマーシャリングを活用する。
 
 ただ、マーシャリングとの相性はそのライブラリのメモリ管理の方針によって変化する部分があり、本当にマーシャリングを用いるべきかどうかはケースバイケースで判断する必要がある。マーシャリングとの相性が悪いと感じたら、 早々に生ポインタないしは `IntPtr` を用いた「自前マーシャリング」に切り替えるべきかもしれない。
 
-## In/Out 属性の付与
+### In/Out 属性の付与
 
 関数の引数に参照／配列を用いる場合は明示的に `In`, `Out` 属性を与えること。この属性付けに実質的な効果があるとは限らないが、可読性の面から付けておいた方が良い。ただし `out` 修飾子を用いる場合は不要（`Out` 属性であることは自明なので）。
 
-# Marshaling
+## Marshaling
 
 https://docs.microsoft.com/en-us/dotnet/framework/interop/interop-marshaling
 
-## 返値のマーシャリング
+### 返値のマーシャリング
 
 `[return: MarshalAs(..)]` のようにする。
 
@@ -30,11 +32,11 @@ https://docs.microsoft.com/en-us/dotnet/framework/interop/interop-marshaling
 
 `[return: MarshalAs(UnmanagedType.U1)] static extern bool Foo();`
 
-## Struct Layout
+### Struct Layout
 
 `struct` における `StructLayout` のデフォルト設定は `Sequential` なので、これを明示的に付与する必要は無い。
 
-## Blittable / Non-blittable
+### Blittable / Non-blittable
 
 - C# の `enum` は表現型の一種で、実体には任意の整数型を使うことができる。つまり blittable である。
   - デフォルトは `int` が使用される。
