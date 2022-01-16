@@ -6,7 +6,7 @@ C# の managed code と unmanaged code の連携について。
 
 Interoperability におけるデータのやり取りを blittable 型のみで完結させるというのは、一つの理想系。マーシャリングを行わずに interoperability を実現することができる。
 
-関数の引数には参照や配列を使っても構わない。　Unmanaged 側ではポインタとして受け取ることができる。これらは pinning によって unmanaged 側に引き渡されるため、余計なコピーは発生しない（はず）。
+関数の引数には参照や配列を使っても構わない。 Unmanaged 側ではポインタとして受け取ることができる。これらは pinning によって unmanaged 側に引き渡されるため、余計なコピーは発生しない（はず）。
 
 ## マーシャリングを用いるケース
 
