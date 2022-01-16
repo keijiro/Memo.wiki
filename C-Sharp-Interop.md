@@ -1,6 +1,6 @@
 # C# Interoperability
 
-C# の managed code と unmanaged code の連携について。
+C# の managed code と unmanaged code の連携について。ここで扱うのは Platform Invoke だけであり、 COM Invoke は考慮しない。
 
 ## 方針
 
