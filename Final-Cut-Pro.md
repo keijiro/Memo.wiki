@@ -10,3 +10,5 @@
   - 場所はどこでもよいが、今のところ `~/Movie` 下に「ライブラリ名＋ `Cache`」で作成するようにしている。
   - Delete Generated Library Files では Thumbnail Media が削除されないため、この手続きは必須になる。
 - Delete Generated Library Files で中間生成ファイルを全削除する。
+- `tar` で固める。
+  - `tar --use-compress-program=pigz -c -v -f foo.fcpbundle.tar.gz foo.fcpbundle`
