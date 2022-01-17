@@ -53,3 +53,9 @@ https://docs.microsoft.com/en-us/dotnet/framework/interop/interop-marshaling
   - `enum Foo : ushort` のようにしてデータ型を変更できる。
 - `bool` は blittable ではない。
   - Interop で使用するには、 `MarshalAs` を使ってマーシャリングするか、 `uchar` などの型で置き換える必要がある。
+
+## 細々としたこと
+
+### `bool` に `MarshalAs` は必要か？
+
+`struct` のメンバーには必須。関数の引数／返値については、データサイズの差異がスタック上のアラインメントで吸収されるため、 `MarshalAs` を与えなくとも結局は正常に動いてしまう。
