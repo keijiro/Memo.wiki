@@ -28,7 +28,7 @@ https://docs.microsoft.com/en-us/dotnet/framework/interop/default-marshaling-for
 
 Unmanaged 側で文字列の書き換えを行いたい場合は `StringBuilder` を用いる。 C# 側のシグネチャでは `StringBuilder` を引数とし、 unmanaged 側では `char*` として受け取る。バッファサイズは `Capacity+1` を渡す。
 
-Unmanaged から返値として文字列を返すケースは、メモリの扱いが問題になる。返されたメモリブロックの所有権は managed 側に渡り `CoTaskMemFree` で解放されることになるので、つまり unmanaged 側では `CoTaskMemAlloc` を使ってメモリを確保する必要があるが、これは Windows 以外ではどうしたら良いのか？ 多くの場合は malloc を使っておけばよいようだが、例えば WebGL ではどうなる？ などと考え始めると難しい。文字列返値は用いない方がいいだろう。
+Unmanaged から返値として文字列を返すケースは、メモリの扱いが問題になる。返されたメモリブロックの所有権は managed 側に渡り `CoTaskMemFree` で解放されることになるので、つまり unmanaged 側では `CoTaskMemAlloc` を使ってメモリを確保する必要があるが、これは Windows 以外ではどうしたら良いのか？ 多くの場合は malloc を使っておけばよいようだが、例えば WebGL ではどうなる？ などと考え始めると難しい。文字列返値をどうしても使用したい場合は、メモリ管理は自前で行い、受け渡しには `IntPtr` を用いるようにするのがよいだろう。
 
 ## Marshaling
 
