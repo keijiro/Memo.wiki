@@ -22,7 +22,7 @@ Unmanaged 構造体がポインタを含むようなケースや、 `bool` の�
 
 ### 文字列の扱い
 
-引数として managed から unmanaged への引き渡しを行う場合、マーシャリングを用いるのが無難。ただしこれは読み取り専用となり、書き換えることはできない。
+引数として managed から unmanaged への引き渡しを行う場合、マーシャリングを用いるのが無難。デフォルトでは `[MarshalAs(UnmanagedType.LPStr)]` となり、つまりヌル終端 ANSI 文字列へのポインタとして渡されることになる。なお、この文字列は読み取り専用となり、書き換えることはできない。
 
 Unmanaged 側で文字列の書き換えを行いたい場合は `StringBuilder` を用いる。 C# 側のシグネチャでは `StringBuilder` を引数とし、 unmanaged 側では `char*` として受け取る。バッファサイズは `Capacity+1` を渡す。
 
