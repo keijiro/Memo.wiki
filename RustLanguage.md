@@ -24,3 +24,9 @@ cargo build --target=x86_64-pc-windows-gnu
 https://github.com/keijiro/UnityRustPlugin
 
 注意点としては、 crate-type として `dylib` ではなく `cdylib` を用いること。
+
+## 構造体レイアウト
+
+https://doc.rust-lang.org/reference/type-layout.html#representations
+
+デフォルトのレイアウトは不定。勝手に並べ替えが行われる。 C# Interop などで使うには `#[repr(C)]` が必須。
