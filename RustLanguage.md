@@ -21,7 +21,9 @@ cargo build --target=x86_64-pc-windows-gnu
 
 # Unity のネイティブプラグインに使う
 
-https://github.com/keijiro/UnityRustPlugin
+実装のパターンを UnityRustTestbed プロジェクトに集約してある。
+
+https://github.com/keijiro/UnityRustTestbed
 
 注意点としては、 crate-type として `dylib` ではなく `cdylib` を用いること。
 
