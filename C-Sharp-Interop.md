@@ -54,6 +54,19 @@ https://docs.microsoft.com/en-us/dotnet/framework/interop/interop-marshaling
 - `bool` は blittable ではない。
   - Interop で使用するには、 `MarshalAs` を使ってマーシャリングするか、 `uchar` などの型で置き換える必要がある。
 
+## SafeHandle
+
+生存期間の概念が存在する unmanaged オブジェクトを扱うには `SafeHandle` を使うのが便利。継承によってカスタマイズ可能なスマートポインタのようなもの。あたかも `IDisposable` を実装した managed クラスのように扱える。また、マーシャリングによって `void*` と `SafeHandle` の間の自動変換が行われるため、仲介コードの実装も大いに簡略化される。
+
+https://blog.benoitblanchon.fr/safehandle/
+
+KlakNDI 等で多用しているので、それをベースにして使用する。[この辺り](https://github.com/keijiro/KlakNDI/blob/main/jp.keijiro.klak.ndi/Runtime/Interop/Recv.cs)の実装を参照のこと。
+
+- コンストラクタは private で、 static ファクトリ関数を用意する。
+- `ReleaseHandle` を実装する。
+- P/Invoke による unmanaged エントリポイントは private に隠す。
+- それらに対応する public 関数を用意する。
+
 ## 細々としたこと
 
 ### `bool` に `MarshalAs` は必要か？
