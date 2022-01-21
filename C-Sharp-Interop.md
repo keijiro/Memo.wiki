@@ -20,6 +20,14 @@ Unmanaged 構造体がポインタを含むようなケースや、 `bool` の�
 
 関数の引数に参照／配列を用いる場合は明示的に `In`, `Out` 属性を与えること。この属性付けに実質的な効果があるとは限らないが、可読性の面から付けておいた方が良い。ただし `out` 修飾子を用いる場合は不要（`Out` 属性であることは自明なので）。
 
+### 配列の扱い
+
+https://docs.microsoft.com/en-us/dotnet/framework/interop/default-marshaling-for-arrays
+
+P/Invoke で配列を渡す場合のデフォルトの挙動は `[In]` 属性になるらしい。ただ、 blittable 型の配列を渡した場合、 pinning によって実メモリブロックが渡されるため、 `[In]` 属性でも書き換えができてしまう模様。
+
+非 blittable 型の配列は大量のマーシャリングが発生することになるため、できるだけ使用は避けたい。
+
 ### 文字列の扱い
 
 https://docs.microsoft.com/en-us/dotnet/framework/interop/default-marshaling-for-strings#strings-used-in-platform-invoke
