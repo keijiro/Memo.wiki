@@ -12,6 +12,12 @@
 lipo -create -output test.bundle test_arm.dylib test_x86.dylib
 ```
 
+## gcc でフレームワークをリンクする
+
+`-framework` オプションを使う。
+
+`gcc test.c -framework Foundation`
+
 # iOS
 
 `.m` や `.c` などのソースファイルを置くことで対応もできるが、ファイル数が多くなって煩雑。 `.a` の形で取り込むのが良い。
