@@ -21,3 +21,4 @@
 - [Final Cut Pro](Final-Cut-Pro)
 - [ZeroMQ](ZeroMQ)
 - [Unity Visual Scripting](UnityVisualScripting)
+- [Davinci Resolve](DaVinciResolve)
